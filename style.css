@@ -1,340 +1,118 @@
-body{
-    background-color: rgb(28, 25, 25);
-      overflow-x: hidden;
+/* ===== Reset defaults ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-.header{
+body {
+    background-color: rgb(28, 25, 25);
+    overflow-x: hidden; /* prevent horizontal scroll */
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Header ===== */
+.header {
     display: flex;
     flex-direction: row;
-    overflow-x: auto;
-    padding:10px;
+    overflow-x: auto;      /* horizontal scroll if needed */
+    padding: 10px;
     height: 60px;
-   
-   
-     
-   
+    scrollbar-width: none; /* Firefox */
 }
 
 .header::-webkit-scrollbar {
-  display: none;
+    display: none;         /* Chrome, Safari */
 }
 
-.first{
+/* Individual items inside header */
+.first {
     display: flex;
-    flex-direction: row;
+    align-items: center;
     border: 2px solid white;
     border-radius: 9px;
     width: 116px;
+    height: 50px;
     background-color: white;
-   height: 50px;
-   
-  
+    margin-right: 10px;
 }
 
-.one img{
-   width: 60px;
-   height: 50px;
-   margin-right: -5px;
-   border-radius: 7px;
-
-    
+.first img {
+    width: 60px;
+    height: 50px;
+    border-radius: 7px;
+    object-fit: cover;
 }
 
-.bn button{
+/* Buttons in header */
+.bn button,
+button {
     background-color: rgb(46, 41, 41);
     color: white;
-    padding: 15px;
-    border-radius: 0px 7px 7px 0px ;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 0px 7px 7px 0px;
     height: 50px;
-    
+    cursor: pointer;
 }
 
-.second{
-    margin-left: 20px;
-    display: flex;
-}
-
-
-button:hover{
+button:hover,
+.bn button:hover {
     background-color: black;
 }
 
-.third{
+/* ===== Content Rows ===== */
+.A, .B, .C, .D, .E {
     display: flex;
-    margin-left: 20px;
-}
-
-.fourth{
-     display: flex;
-    margin-left: 20px;
-}
-
-.fifth{
-     display: flex;
-    margin-left: 20px;
-}
-
-.sixth{
-     display: flex;
-    margin-left: 20px;
-}
-
-.seventh{
- display: flex;
-    margin-left: 20px;
-}
-
-
-.eith{
- display: flex;
-    margin-left: 20px;
-}
-
-.ninth{
- display: flex;
-    margin-left: 20px;
-}
-
-
-
-.tenth{
-     display: flex;
-    margin-left: 20px;
-}
- 
-
-.eleventh{
-     display: flex;
-    margin-left: 20px;
-}
-
-
-.twelvth{
-     display: flex;
-    margin-left: 20px;
-}
-
-
-
-
-.thirteenth{
-     display: flex;
-    margin-left: 20px;
-}
-
-
-.fourteenth{
-     display: flex;
-    margin-left: 20px;
-}
-
-.fiftith{
-     display: flex;
-    margin-left: 20px;
-}
-
-.sixtinth{
-     display: flex;
-    margin-left: 20px;
-}
-img {
-     height: 54px;
-   border-radius: 5px 0px 0px 5px ;
-   width: 100px;
-}
-
-button{
-    background-color: rgb(46, 41, 41);
-    padding: 19px;
-    color: white;
-     border-radius: 0px 5px 5px 0px ;
-     height: 56px;
-}
-
-.a{
-    width: 319px;
-    height: 204px;
-    border-radius: 10px;
-    margin-top: 10px;
-    margin-right:22px ;
-}
-
-.A{
- 
-    display: flex;
-    margin-top: 10px;
-  
-  
-}
-
-.b{
-    margin-right: 22px;
-   height: 220px;
-   width:220px;
-   border-radius: 10px;
-}
-
-.c{
-     margin-right: 22px;
-   height: 220px;
-   width:300px;
-   border-radius: 10px;
-}
-.d{
-     margin-right: 20px;
-   height: 220px;
-   width:400px;
-   border-radius: 10px;
-   padding: 20px;
-   height: 180px;
-}
-
-.e{
-     margin-right: 22px;
-   height: 220px;
-   width:210px;
-   border-radius: 10px;
-}
-
-.B{
-     display: flex;
+    flex-wrap: wrap;        /* items wrap to next line */
+    gap: 22px;              /* consistent spacing */
     margin-top: 20px;
 }
 
-.f{
-     margin-right: 22px;
-   height: 220px;
-   width:240px;
-   border-radius: 10px;
-}
-
-.g{
-    width: 365px;
-    height: 204px;
+/* Cards / Images inside rows */
+.A div, .B div, .C div, .D div, .E div {
+    background-color: rgb(46, 41, 41); /* default background if needed */
     border-radius: 10px;
-    margin-top: 10px;
-    margin-right:22px ;
+    width: 300px;           /* default width */
+    max-width: 100%;        /* prevents overflow on small screens */
+    height: auto;           /* maintain aspect ratio */
+    flex: 1 1 300px;        /* flex-grow, flex-shrink, base width */
 }
 
-.h{
-    margin-right: 22px;
-   height: 220px;
-   width:240px;
-   border-radius: 10px;
-}
-
-.i{
-    width: 352px;
-    height: 204px;
+/* Example for images inside cards if you have img tags */
+.A div img,
+.B div img,
+.C div img,
+.D div img,
+.E div img {
+    width: 100%;
+    height: auto;
     border-radius: 10px;
-    margin-top: 10px;
-    margin-right:22px ;
-    background-color: rgb(46, 41, 41);
+    object-fit: cover;
 }
 
-.j{
-      margin-right: 22px;
-   height: 220px;
-   width:260px;
-   border-radius: 10px;
+/* ===== Individual card variations if needed ===== */
+.a { width: 319px; height: 204px; }
+.b { width: 220px; height: 220px; }
+.c { width: 300px; height: 220px; }
+.d { width: 400px; height: 180px; padding: 20px; }
+.e { width: 210px; height: 220px; }
+.f { width: 240px; height: 220px; }
+.g { width: 365px; height: 204px; }
+.h { width: 240px; height: 220px; }
+.i { width: 352px; height: 204px; background-color: rgb(46,41,41); }
+.j { width: 260px; height: 220px; }
+/* ... add other cards as needed ... */
+
+/* ===== Make everything responsive ===== */
+@media (max-width: 1024px) {
+    .A div, .B div, .C div, .D div, .E div {
+        flex: 1 1 45%;  /* 2 items per row on medium screens */
+    }
 }
 
-.C{
-    
-     display: flex;
-    margin-top: 20px;
+@media (max-width: 600px) {
+    .A div, .B div, .C div, .D div, .E div {
+        flex: 1 1 90%;  /* 1 item per row on small screens */
+    }
 }
-
-.k{
-     margin-right: 22px;
-   height: 220px;
-   width:220px;
-   border-radius: 10px;
-}
-
-.l{
-    margin-right: 22px;
-   height: 220px;
-   width:220px;
-   border-radius: 10px;
-}
-
-.m{
-     width: 352px;
-    height: 204px;
-    margin-top: 10px;
-    margin-right:22px ;
-    background-color: rgb(46, 41, 41);
-}
-
-.n{
-     width: 352px;
-    height: 204px;
-    margin-top: 10px;
-    margin-right:22px ;
-    background-color: rgb(46, 41, 41);
-}
-
-.o{
- width: 352px;
-    height: 204px;
-    border-radius: 10px;
-    margin-top: 10px;
-    margin-right:22px ;
-    background-color: rgb(46, 41, 41);
-}
-
-.D {
- display: flex;
-    margin-top: 20px;
-}
-
-
-.p{
-     width: 365px;
-    height: 204px;
-    border-radius: 10px;
-    margin-top: 10px;
-    margin-right:22px ;
-}
-
-.q{
-     margin-right: 20px;
-   height: 220px;
-   width:400px;
-   border-radius: 10px;
-   padding: 20px;
-   height: 180px;
-}
-
-.r , .t ,.v , .w{
-     width: 370px;
-    height: 204px;
-    border-radius: 10px;
-    margin-top: 10px;
-    margin-right:22px ;
-    background-color: rgb(46, 41, 41);
-}
-.s {
-     margin-right: 22px;
-   height: 220px;
-   width:300px;
-   border-radius: 10px;
-}
-
-.E{
-     
- display: flex;
-    margin-top: 20px;
-
-}
-
-.u{
-     width: 340px;
-    height: 204px;
-    border-radius: 10px;
-    margin-top: 10px;
-    margin-right:22px ;
-}
-
-
